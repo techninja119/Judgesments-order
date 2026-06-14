@@ -1,0 +1,14 @@
+{
+	"id": "ORDER Tarot",
+	"name": "ORDER Tarot",
+	"display_name": "ORDER Tarot",
+	"author": ["Techninja119 (thanks to the wiki and the modding community"],
+	"description": "makes ORDER play when you hover over the Judgement Tarot card",
+	"prefix": "TN119",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "#B00B69",
+	"badge_text_colour": "#4FF496",
+	"version": "0.1-beta",
+	"dependencies": []
+}
